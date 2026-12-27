@@ -18,7 +18,6 @@ const status = form.querySelector('[role=status]');
 const submit = form.querySelector('button');
 const preview = location.hostname === 'yermusevych.github.io';
 if (preview) {
-  form.querySelector('.preview-note').hidden = false;
   submit.firstChild.textContent = 'Try demo form ';
 }
 submit.disabled = false;

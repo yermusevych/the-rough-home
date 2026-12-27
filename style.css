@@ -69,7 +69,6 @@ footer{gap:10px;font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-form .preview-note:not(.label){margin:0;font-size:14px;max-width:none}
 .gallery h1{font-size:clamp(42px,5vw,88px)}
 .grid button{background:none;text-align:left;padding:0}
 .grid button:hover img,.grid a:hover img{filter:brightness(.92)}
