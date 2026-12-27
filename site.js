@@ -1,7 +1,8 @@
 const projects = [...document.querySelectorAll('.grid a')];
 const photo = document.querySelector('#hero-photo');
-let active = 3;
+let active = -1;
 function changeProject(step) {
+  if (active === -1) active = step > 0 ? -1 : 0;
   active = (active + step + projects.length) % projects.length;
   const project = projects[active];
   const image = project.querySelector('img');
